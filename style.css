@@ -1,0 +1,42 @@
+body{
+    background:#0a0f1f;
+    color:#fff;
+    font-family:Arial;
+}
+
+.container{
+    max-width:360px;
+    margin:60px auto;
+}
+
+.box{
+    background:#121a33;
+    padding:15px;
+    margin:12px;
+    border-radius:12px;
+    text-align:center;
+}
+
+select,button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+}
+
+button{
+    background:linear-gradient(90deg,#00c6ff,#ff4ecd);
+    color:white;
+    font-weight:bold;
+}
+
+#keyBox{
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.small{
+    font-size:13px;
+    color:#9ef;
+}
